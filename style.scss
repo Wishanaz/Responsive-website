@@ -102,25 +102,31 @@ main {
       }
     }
   }
-
-  // Tablet: 576px – 991px
-  @media screen and (min-width: 576px) and (max-width: 991px) {
-    section.view1 {
-      @include flex-column(1rem); // stacked layout
-      .bottom {
-        padding: 2.5rem;
-
-        .text {
-          h1 {
-            font-size: 2.4rem;
+  section.view2{
+    @include flex-column(2.5rem);
+    width: 100%;
+    padding: 1rem;
+      .top,.bottom{
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        color: white;
+          .element{
+            @include flex-column(0.5rem);
+            text-align: center;
+            small{
+              opacity: 0.6;
+              letter-spacing: 2px;
+            }
+            h2{
+              font-size: 2.2rem;
+              font-weight: 400;
+              letter-spacing: 1.5px;
+            }
           }
-          p {
-            font-size: 1rem;
-          }
-        }
       }
-    }
   }
+
 
   // Laptop: ≥992px
   @media screen and (min-width: 992px) {
@@ -170,5 +176,16 @@ main {
         }
       }
     }
+      section.view2{
+        flex-direction: row;
+          .top,.bottom{
+            .element{
+              h2{
+                font-size: 4rem;
+                font-weight: 400;
+              }
+            }
+          }
+  }
   }
 }
