@@ -29,10 +29,12 @@ main {
   flex-direction: column;
   align-items: center;
   padding: 0 1rem; // safe horizontal padding
-
+  gap: 1rem;
+  
   section.view1 {
     @include flex-column(0.7rem);
-    padding: 1rem;
+    // padding: 1rem;
+    padding-top: 1rem;
     width: 100%;
     color: #e9e7e2;
 
@@ -46,10 +48,9 @@ main {
     }
 
     .bottom {
-      
       background-color: #1e1e1e;
       @include flex-column(0.5rem);
-      padding: 2rem 1rem;
+      padding: 2rem 1.5rem;
       border-radius: 0.5rem;
 
       p {
@@ -59,45 +60,46 @@ main {
 
       .text {
         @include flex-column(0.5rem);
-        padding-top: 4.5rem;
-
+        padding-top: 3rem;
         h1 {
           font-weight: 500;
           text-transform: uppercase;
           font-size: 2rem;
+          letter-spacing: 3px;
         }
 
         p {
+          width: 90%;
           font-size: 1.1rem;
           color: #959492;
           font-weight: 700;
-          line-height: 1.5;
-          text-transform: capitalize;
+          line-height: 2;
+          align-self: flex-start;
+          text-transform: lowercase;
         }
 
         .circle {
           display: flex;           // icon + text inline
           align-items: center;
           gap: 1rem;
-          padding-top: 1rem;
+          padding-top: 3rem;
+            i {
+              padding: 0.8rem;
+              border: 1px solid rgb(128, 128, 128);
+              background-color: #95949259;
+              border-radius: 50%;
+              font-size: 1rem;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            }
 
-          i {
-            padding: 0.8rem;
-            border: 1px solid rgb(128, 128, 128);
-            background-color: #95949259;
-            border-radius: 50%;
-            font-size: 0.8rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-          }
-
-          .circle-para {
-            font-size: 1rem;
-            color: white;
-            font-weight: 400;
-            text-transform: uppercase;
-          }
+            .circle-para {
+              font-size: 1rem;
+              color: white;
+              font-weight: 400;
+              text-transform: uppercase;
+            }
         }
       }
     }
@@ -126,8 +128,84 @@ main {
           }
       }
   }
+  section.view3{
+    width: 100%;
+    color: white;
+    @include flex-column(1rem);
+      .top{
+        width: 100%;
+          img{
+            width: 100%;
+            border-radius: 0.5rem;
+          }
+      
+        }
+      .bottom>p{
+        text-transform: uppercase;
+      }
+      .bottom{
+        width: 100%;      
+        background-color: #1e1e1e;
+        border-radius: 0.5rem;
+        padding: 2rem 1.5rem;
+        border-radius: 0.5rem;
+          .text{
+            padding-top: 3rem;
+              h1{
+                font-size: 2.5rem;
+                font-weight: 500;
+                width: 80%;
+                line-height: 1;
+                padding-bottom: 1.5rem;
+              }
+              p{
+                opacity: 0.6;
+                line-height: 2;
+              }
+          }
+      }
 
+      
+  }
+  section.view4{
+    width: 100%;
+    color: white;
+    @include flex-column(1rem);
+      .top{
+        width: 100%;
+          img{
+            width: 100%;
+            border-radius: 0.5rem;
+          }
+      
+        }
+      .bottom>p{
+        text-transform: uppercase;
+      }
+      .bottom{
+        width: 100%;      
+        background-color: #1e1e1e;
+        border-radius: 0.5rem;
+        padding: 2rem 1.5rem;
+        border-radius: 0.5rem;
+          .text{
+            padding-top: 3rem;
+              h1{
+                font-size: 2.5rem;
+                font-weight: 500;
+                width: 80%;
+                line-height: 1;
+                padding-bottom: 1.5rem;
+              }
+              p{
+                opacity: 0.6;
+                line-height: 2;
+              }
+          }
+      }
 
+      
+  }
   // Laptop: ≥992px
   @media screen and (min-width: 992px) {
     section.view1 {
@@ -148,7 +226,6 @@ main {
 
           h1 {
             font-size: 3.5rem;
-            // width: 90%;
             letter-spacing: 5px;
           }
 
@@ -176,7 +253,7 @@ main {
         }
       }
     }
-      section.view2{
+    section.view2{
         flex-direction: row;
           .top,.bottom{
             .element{
@@ -187,5 +264,69 @@ main {
             }
           }
   }
+    section.view3{
+      width: 100%;
+      flex-direction: row-reverse;
+      .top,.bottom{
+        width: 50%;
+      }
+      .bottom{
+        padding-top: 3rem;
+        padding-left: 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+          .text{
+            h1{
+              font-size: 2.5rem;
+              font-weight: 400;
+              letter-spacing: 2px;
+              text-transform: uppercase;
+              line-height: 1.5;
+            }
+            .paragraphs{
+              display: flex;
+              gap: 2rem;
+                .p1,.p2{
+                  width: 50%;
+                }
+            }
+          }
+      }
+
+    }
+    section.view4{
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      .top,.bottom{
+        width: 50%;
+      }
+      .bottom{
+        padding-top: 3rem;
+        padding-left: 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+          .text{
+            h1{
+              font-size: 2.5rem;
+              font-weight: 400;
+              letter-spacing: 2px;
+              text-transform: uppercase;
+              line-height: 1.5;
+            }
+            .paragraphs{
+              display: flex;
+              gap: 2rem;
+                .p1,.p2{
+                  width: 50%;
+                }
+            }
+          }
+      }
+
+    }
+    
   }
 }
