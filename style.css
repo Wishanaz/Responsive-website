@@ -22,6 +22,7 @@ main {
   align-items: center;
   padding: 0 1rem;
   gap: 1rem;
+  margin: 0 auto;
 }
 main section.view1 {
   display: flex;
@@ -197,6 +198,153 @@ main section.view4 .bottom .text p {
   opacity: 0.6;
   line-height: 2;
 }
+main section.view5 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #e9e7e2;
+  padding-top: 1rem;
+}
+main section.view5 .card:nth-child(2) {
+  background-image: url(./assets/section5-1.webp);
+}
+main section.view5 .card:nth-child(3) {
+  background-image: url(./assets/sectoin5-2.webp);
+}
+main section.view5 .card:nth-child(4) {
+  background-image: url(./assets/section5-3.webp);
+}
+main section.view5 h1 {
+  font-size: 2rem;
+  padding-left: 1rem;
+  font-weight: 500;
+  padding-bottom: 1rem;
+}
+main section.view5 .card {
+  width: 100%;
+  padding: 1.5rem;
+  background-size: cover;
+  aspect-ratio: 1/1;
+  border-radius: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  justify-content: space-between;
+}
+main section.view5 .card .top {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+main section.view5 .card .top i {
+  background-color: rgba(98, 95, 95, 0.5137254902);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border: 1px solid rgb(174, 169, 169);
+  border-radius: 2rem;
+  padding: 0.8rem;
+  font-size: 1rem;
+}
+main section.view5 .card .bottom {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(98, 95, 95, 0.5137254902);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border: 1px solid rgb(174, 169, 169);
+  border-radius: 0.7rem;
+  padding: 1rem;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+main section.view5 .card .bottom p {
+  text-transform: uppercase;
+}
+main section.view6 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  color: #e9e7e2;
+}
+main section.view6 .top {
+  width: 100%;
+}
+main section.view6 .top img {
+  width: 100%;
+  border-radius: 0.5rem;
+}
+main section.view6 .bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  justify-content: space-between;
+  background-color: #1e1e1e;
+  border-radius: 0.5rem;
+  padding: 2rem 1.5rem;
+  border-radius: 0.5rem;
+}
+main section.view6 .bottom .b-top p {
+  opacity: 0.8;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+}
+main section.view6 .bottom .b-top h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+main section.view6 .bottom .b-btm {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+main section.view6 .bottom .b-btm i {
+  background-color: rgba(149, 148, 146, 0.1647058824);
+  padding: 0.5rem;
+  border-radius: 1rem;
+  border: 1px solid rgb(130, 126, 126);
+}
+main section.view6 .bottom .b-btm p {
+  letter-spacing: 2px;
+}
+main section.view7 {
+  width: 100%;
+  color: rgba(0, 0, 0, 0.88);
+  background-color: #CEBD63;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+main section.view7 p {
+  font-size: 1rem;
+}
+main section.view7 h1 {
+  font-weight: 400;
+  font-size: 2.5rem;
+  width: 90%;
+  line-height: 1.1;
+}
+main section.view7 button {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #121212;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+}
+main section.view7 button small {
+  font-size: 1rem;
+  color: white;
+}
+main section.view7 button i {
+  color: white;
+}
 @media screen and (min-width: 992px) {
   main section.view1 {
     flex-direction: row;
@@ -299,5 +447,42 @@ main section.view4 .bottom .text p {
   }
   main section.view4 .bottom .text .paragraphs .p1, main section.view4 .bottom .text .paragraphs .p2 {
     width: 50%;
+  }
+  main section.view5 {
+    flex-direction: row;
+    flex-wrap: wrap; /* important! allows h1 to break to a new line */
+    gap: 1rem;
+  }
+  main section.view5 h1 {
+    flex-basis: 100%; /* forces h1 to take entire width */
+  }
+  main section.view5 .card {
+    flex: 1 1 calc(33.333% - 1rem);
+  }
+  main section.view6 {
+    flex-direction: row;
+  }
+  main section.view6 .bottom {
+    padding: 2rem;
+  }
+  main section.view6 .bottom .b-top h1 {
+    font-size: 2.5rem;
+    width: 80%;
+    letter-spacing: 5px;
+    font-weight: 500;
+  }
+  main section.view7 {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+  main section.view7 .text {
+    flex-direction: column;
+  }
+  main section.view7 .text h1 {
+    font-size: 4rem;
+    width: 55%;
+  }
+  main section.view7 .btn button {
+    white-space: nowrap;
   }
 }/*# sourceMappingURL=style.css.map */
